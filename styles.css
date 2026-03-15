@@ -1,0 +1,181 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Oswald", sans-serif;
+}
+.section-left{
+   display: inline-block;
+    margin-left: 70px;
+}
+
+.section-right {
+    display: inline-block;
+}
+.image-logo {
+width: 595.18px;
+height: 500px;
+margin: 80px 0 0 30px;
+
+
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 62px;
+    line-height: 82px;
+    letter-spacing: 0.6px;
+    color: #730909;
+    width: 582px;
+}
+
+h2 {
+
+    font-weight: 300;
+    font-size: 30px;
+    line-height: 20px;
+    letter-spacing: 0.3px;
+    color: #732222;
+    width: 582px;
+    margin: 15px;
+}
+
+p {
+  font-weight: 400;
+    font-size: 18px;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+    color: #6c23239c;
+    width: 493px;
+}
+
+header {
+    margin: 48px 0px;
+
+     
+  
+}
+
+.linke-header {
+    margin-right: 40px;;
+     font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0.5px;
+    text-align: center;
+    width: 79px;
+    height: 21px;
+}
+
+.button-brian {
+width: 124px;
+height: 51px;
+color: brown;
+background-color: black;
+font-weight: 500;
+font-size: 26px;
+line-height: 100%;
+letter-spacing: 1.5px;
+cursor: pointer;
+border: 2px solid brown;
+
+}
+.button-toretto {
+width: 112px;
+height: 27px;
+font-size: 25px;
+cursor: pointer;
+color: black;
+-webkit-text-stroke: 0.5px brown;
+background: transparent;
+border: none;
+margin-top: 20px;
+text-align-last: right;
+
+}
+
+@media screen and ( max-width: 900px){
+
+    header, p{
+        display: none;
+    }
+h1{
+width: 278px;
+height: 60px;
+font-weight: 700;
+font-size: 70px;
+line-height: 44px;
+letter-spacing: 0.6px;
+text-align: center;
+margin: 2px 55px 15px 35px;
+
+}
+h2{
+width: 358px;
+height: 60px;
+font-weight: 400;
+font-size: 22px;
+line-height: 45px;
+letter-spacing: 0.4px;
+text-align: center;
+margin-top: 65px;
+}
+
+.image-logo {
+
+    width: 100%;
+    height: 310px;
+    margin-top: 62px;
+    margin-left: 0;
+    display: block;
+    
+}
+
+.section-left{
+
+    width: 100%;
+  
+}
+
+main{
+    width: 100vw;
+    height: 100vh;
+}
+
+.spam-h1{
+font-size: 32px;
+font-weight: 500;
+
+}
+.spam-furiosos {
+
+   margin-left: 75px;
+}
+
+.button-toretto {
+display: block;
+margin: 0 auto;
+margin-top: 13px;
+font-weight: 400;
+font-size: 30px;
+ text-align: center;
+margin-left: 0152px;
+}
+.section-right {
+   width: 100%;
+}
+
+.container{
+  display: flex;
+  align-items: center;
+  text-align: center;
+  flex-direction: column-reverse;
+
+}
+
+body{
+    width: 100vw;
+}
+
+}
+
